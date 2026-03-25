@@ -1,0 +1,36 @@
+{
+  "hypothesis_1": {
+    "test": "Two-Proportion Z-Test",
+    "H0": "New layout conversion rate = Old layout conversion rate",
+    "H1": "New layout conversion rate > Old layout conversion rate",
+    "z_statistic": 0.4517,
+    "p_value": 0.3258,
+    "ci_95": [
+      -0.0334,
+      0.0534
+    ],
+    "conclusion": "Fail to reject H0"
+  },
+  "hypothesis_2": {
+    "test": "Welch's Independent T-Test",
+    "H0": "Mean session time is equal across layouts",
+    "H1": "Mean session time differs across layouts",
+    "t_statistic": 12.4069,
+    "p_value": 0.0,
+    "ci_95": [
+      22.18,
+      25.99
+    ],
+    "cohen_d": 0.7855,
+    "conclusion": "Reject H0"
+  },
+  "hypothesis_3": {
+    "test": "Chi-Squared Test of Independence",
+    "H0": "Conversion is independent of user segment",
+    "H1": "Conversion depends on user segment",
+    "chi2_statistic": 1.1555,
+    "degrees_of_freedom": 2,
+    "p_value": 0.5612,
+    "conclusion": "Fail to reject H0"
+  }
+}
